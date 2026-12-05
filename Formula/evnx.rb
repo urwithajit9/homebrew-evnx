@@ -1,28 +1,28 @@
 class Evnx < Formula
   desc "Manage .env files — validate, scan for secrets, convert formats, and sync them end-to-end encrypted"
   homepage "https://www.evnx.dev"
-  version "0.16.0"
+  version "0.16.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/urwithajit9/evnx/releases/download/v#{version}/evnx-aarch64-apple-darwin.tar.gz"
-      sha256 "06f372db2425d4931aef9c942db88165590388f3db7528444a6380c561d4c7ed"
+      sha256 "5a8f5a3da15f644518c49ebe751e915cb8e491252aa669a3260fdcff2e8665ab"
     end
     on_intel do
       url "https://github.com/urwithajit9/evnx/releases/download/v#{version}/evnx-x86_64-apple-darwin.tar.gz"
-      sha256 "b84d87085b83b086826eeb11d988b65a81936badd0606b00896dd15930d0a59d"
+      sha256 "06c10831fe1897f470877477d3fa61aae523540f8cbf3c6ae03f4983e2c32012"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/urwithajit9/evnx/releases/download/v#{version}/evnx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "32eb76bb6514b3c42c79b5027db1069aeb1c83018b3143fd930d574ba28093fb"
+      sha256 "39fdc561621a8ab83e8c058ba79ae551c267b9bb799cc39db5eb0a8a1a29aa88"
     end
     on_intel do
       url "https://github.com/urwithajit9/evnx/releases/download/v#{version}/evnx-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "618bf3215319591d0f28f6912b1a1dce64f81e8bb05df602e3265ef457887e39"
+      sha256 "7fe792d2385d63541273094468b05698387dafc0d8a5ff2761639ab07c96706b"
     end
   end
 
